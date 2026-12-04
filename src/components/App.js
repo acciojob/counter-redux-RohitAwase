@@ -1,12 +1,14 @@
-
 import React from "react";
+import Provider from "react-redux";
 import './../styles/App.css';
+import Counter from "./counter";
+
 
 const App = () => {
   return (
-    <div>
-        {/* Do not remove the main div */}
-    </div>
+    <Provider store={store}>
+        <Counter />
+    </Provider>
   )
 }
 
